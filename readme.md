@@ -2,7 +2,7 @@
 
 ### Memorize Theorems, Not Instances: Probing SFT Generalization through Mathematical Reasoning
 
-[![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-blue)](https://arxiv.org/abs/2605.09270)
+[![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-blue)](https://openreview.net/pdf/e884b8ad1739b35664db39cef96b6a3b76f6ba5a.pdf)
 [![arXiv](https://img.shields.io/badge/arXiv-2605.09270-b31b1b.svg)](https://arxiv.org/abs/2605.09270)
 [![Model](https://img.shields.io/badge/Hugging%20Face-Model-yellow)](https://huggingface.co/Ivine111/Theorem-SFT-VL-7B)
 [![Dataset](https://img.shields.io/badge/Data-Theorem%20Learning-green)](train_data/theorem_data.jsonl)
