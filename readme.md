@@ -4,7 +4,8 @@
 
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-blue)](https://openreview.net/pdf/e884b8ad1739b35664db39cef96b6a3b76f6ba5a.pdf)
 [![arXiv](https://img.shields.io/badge/arXiv-2605.09270-b31b1b.svg)](https://arxiv.org/abs/2605.09270)
-[![Model](https://img.shields.io/badge/Hugging%20Face-Model-yellow)](https://huggingface.co/Ivine111/Theorem-SFT-VL-7B)
+[![Qwen2.5-VL Model](https://img.shields.io/badge/Hugging%20Face-Qwen2.5--VL-yellow)](https://huggingface.co/Ivine111/Theorem-SFT-VL-7B)
+[![Llama Model](https://img.shields.io/badge/Hugging%20Face-Llama-yellow)](https://huggingface.co/Ivine111/Llama-Theorem-SFT-3B)
 [![Dataset](https://img.shields.io/badge/Data-Theorem%20Learning-green)](train_data/theorem_data.jsonl)
 
 **Accepted at NeurIPS 2026.**
@@ -13,14 +14,15 @@
 
 Theorem-SFT redirects supervised fine-tuning from memorizing problem-solution patterns toward learning reusable mathematical rules: **when a theorem applies, how its variables map to entities, and how its conclusions follow**.
 
-This repository provides training and evaluation code, a generated theorem-learning dataset, and access to our released vision-language model.
+This repository provides training and evaluation code, a generated theorem-learning dataset, and access to our released Qwen2.5-VL and Llama models.
 
 ## Resources
 
 | Resource | Link |
 | --- | --- |
 | Paper | [arXiv](https://arxiv.org/abs/2605.09270) / [PDF](https://arxiv.org/pdf/2605.09270) |
-| Released model | [Ivine111/Theorem-SFT-VL-7B](https://huggingface.co/Ivine111/Theorem-SFT-VL-7B) |
+| Released model (Qwen2.5-VL) | [Ivine111/Theorem-SFT-VL-7B](https://huggingface.co/Ivine111/Theorem-SFT-VL-7B) |
+| Released model (Llama) | [Ivine111/Llama-Theorem-SFT-3B](https://huggingface.co/Ivine111/Llama-Theorem-SFT-3B) |
 | Generated dataset | [theorem_data.jsonl](train_data/theorem_data.jsonl) |
 | Training scripts | [LLM](scripts/LLM/) / [Vision-language models](scripts/MLLM/) |
 | Evaluation code | [eval/](eval/) / [judge/](judge/) |
@@ -57,13 +59,14 @@ The following results are reported in the [paper](https://arxiv.org/pdf/2605.092
 
 **T-All** applies theorem supervision with LoRA adaptation across all layers; **T-MLP** restricts adaptation to MLP layers. These are paper-level comparisons across training variants, rather than a separate evaluation of the Hugging Face checkpoint.
 
-## Released Model
+## Released Models
 
 | Model | Base model | Format |
 | --- | --- | --- |
 | [Theorem-SFT-VL-7B](https://huggingface.co/Ivine111/Theorem-SFT-VL-7B) | [Qwen2.5-VL-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct) | Merged BF16 Safetensors |
+| [Llama-Theorem-SFT-3B](https://huggingface.co/Ivine111/Llama-Theorem-SFT-3B) | [Llama-3.2-3B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) | Merged checkpoint |
 
-The released checkpoint can be loaded directly with Hugging Face Transformers; no separate LoRA adapter is required.
+The released checkpoints can be loaded directly with Hugging Face Transformers; no separate LoRA adapter is required. See the [Llama model card](https://huggingface.co/Ivine111/Llama-Theorem-SFT-3B#usage) for its inference example.
 
 ### Quick Start
 
@@ -73,7 +76,7 @@ Install the inference dependencies in a CUDA-enabled Python environment:
 pip install torch "transformers>=4.57.1,<5" accelerate pillow
 ```
 
-The following example performs text-only inference with the released vision-language model:
+The following example performs text-only inference with the released Qwen2.5-VL model:
 
 ```python
 import torch
