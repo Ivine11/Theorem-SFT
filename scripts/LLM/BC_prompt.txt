@@ -1,0 +1,17 @@
+You are a physics and mathematics expert.
+
+Given the theorem or definition[Name], please analyze and answer the following:
+
+Definition: What is this theorem or definition? Provide a precise physical and mathematical description.
+
+Conditions: What are the necessary physical conditions and mathematical prerequisites for applying this theorem? Include any constraints on the system, coordinate systems, units, or approximations required.
+
+Intuition: Why does this theorem hold? Explain the physical reasoning, geometric interpretation, or mathematical derivation behind it. Connect to fundamental principles (e.g., conservation laws, symmetry, minimization principles).
+
+Examples: Give at least two concrete examples illustrating how to use this theorem to:
+
+Compute physical quantities (e.g., forces, energies, velocities, fields)
+
+Prove a physical conclusion or predict system behavior
+
+Counterexample: Provide a case where the theorem conditions are not satisfied and explain why the theorem fails or requires modification. Include physical situations where the underlying assumptions break down.

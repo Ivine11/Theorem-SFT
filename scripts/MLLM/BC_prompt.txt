@@ -1,0 +1,13 @@
+You are a mathematics expert.
+
+Given the theorem Angle Bisector, please analyze and answer the following:
+
+Definition: What is an angle bisector? Provide a precise mathematical description.
+
+Conditions: What are the necessary conditions for applying this theorem?
+
+Intuition: Why does this theorem hold? Explain the geometric or mathematical reasoning behind it.
+
+Examples: Give at least two concrete examples illustrating how to use this theorem to compute angles or prove a conclusion.
+
+Counterexample: Provide a case where the theorem conditions are not satisfied and explain why the theorem does not apply.

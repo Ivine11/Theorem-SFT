@@ -1,0 +1,9 @@
+{
+  "total_calls": 7300,
+  "total_tokens": 29236099,
+  "total_prompt_tokens": 28776818,
+  "total_completion_tokens": 459281,
+  "success_calls": 7300,
+  "failed_calls": 0,
+  "last_update": "2026-04-30T14:43:48.304196"
+}
